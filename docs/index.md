@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (1529 estudios)
+# Estudios de vivienda: Colombia — Aptología (1530 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1068,6 +1068,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Bucaramanga (Colombia) vs Granada (España): Granada (España) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-granada-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-granada-es>
 - [Venta en Bucaramanga (Colombia) vs Hyères (Francia): Hyères (Francia) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-hyeres-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-hyeres-fr>
 - [Venta en Bucaramanga (Colombia) vs Iquique (Chile): Iquique (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-iquique-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-iquique-cl>
+- [Venta en Bucaramanga (Colombia) vs Maipú (Argentina): Maipú (Argentina) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-maipu-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-maipu-ar>
 - [Venta en Bucaramanga (Colombia) vs Montevideo (Uruguay): Montevideo (Uruguay) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-montevideo-uy.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-montevideo-uy>
 - [Venta en Bucaramanga (Colombia) vs Nanaimo (Canadá): Nanaimo (Canadá) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-nanaimo-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-nanaimo-ca>
 - [Venta en Bucaramanga (Colombia) vs Póvoa de Lanhoso (Portugal): Póvoa de Lanhoso (Portugal) es 3,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-povoa-de-lanhoso-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-povoa-de-lanhoso-pt>
